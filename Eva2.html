@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluacion 2 Virtual</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="principal">
+            <h2>Validación de Formulario Completo</h2>
+            <form id="formulario1">
+                <div class="group">
+                    <label for="texto1">Nombre:</label>
+                    <input type="text" id="texto1" placeholder="Ingresa tu nombre">
+                </div>
+                <div class="group">
+                    <label for="texto2">Email:</label>
+                    <input type="email" id="texto2" placeholder="Ingresa tu email...">
+                </div>
+
+                <div class="group">
+                    <label>Intereses:</label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" id="check1" value="Programación">Programación
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check2" value="Diseño">Diseño
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check3" value="Gestionar base de datos">Gestionar base de datos
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check4" value="QT">QT
+                        </label>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <label for="select1">País:</label>
+                    <select id="select1">
+                        <option value="">-- Selecciona un país --</option>
+                        <option value="Chile">Chile</option>
+                        <option value="Mexico">Mexico</option>
+                        <option value="Peru">Peru</option>
+                        <option value="España">España</option>
+                        <option value="Bolivia">Bolivia</option>
+                    </select>
+                </div>
+
+                <button type="button" id="botonValidar1">Enviar Formulario</button>
+            </form>
+        </div>
+        <div class="principal">
+            <h2>Validación de Rango de Fechas</h2>
+            <form id="formulario2">
+                <div class="group">
+                    <label for="fechaInicio">Fecha de Inicio:</label>
+                    <input type="date" id="fechaInicio">
+                </div>
+                <div class="group">
+                    <label for="fechaCierre">Fecha de Cierre:</label>
+                    <input type="date" id="fechaCierre">
+                </div>
+                <button type="button" id="botonVerificar">Verificar</button>
+            </form>
+        </div>
+        <div class="principal">
+            <h2>Modificación Dinámica de Propiedades CSS</h2>
+            <div class="botones-css">
+                <button id="botonAgregar">Agrandar</button>
+                <button id="botonReducir">Reducir</button>
+                <button id="botonCambiarColor">Cambiar Color</button>
+                <button id="botonCambiarFondo">Cambiar Fondo</button>
+                <button id="botonReset">Resetear</button>
+            </div>
+
+            <div class="elemento-dinamico" id="elementoDinamico">
+                Elemento Modificable
+            </div>
+        </div>
+    </div>
+
+    <div id="Modal1" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">Validación Exitosa</div>
+            <div class="modal-body" id="modalMensaje">
+                Todos los datos han sido ingresados correctamente.
+            </div>
+            <div class="modal-footer">
+                <button class="close-boton" id="botonCerrarModal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
